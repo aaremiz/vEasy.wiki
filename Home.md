@@ -4,7 +4,7 @@
 
 ####vEasy Automation Framework Reference
 
- * [vEasy::Cluster](vEasy::Cluster)
+ * [vEasy::Cluster](vEasy\:\:Cluster)
  * [vEasy::Connect](vEasy::Connect)
  * [vEasy::Datacenter](vEasy::Datacenter)
  * [vEasy::Datastore](vEasy::Datastore)
