@@ -1,1 +1,4 @@
-###Welcome to the vEasy wiki!
+###Welcome to the vEasy Documentation Wiki!
+
+ * [Quick Start Guide](QuickStartGuide)
+
