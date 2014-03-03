@@ -32,6 +32,10 @@ After that create vEasy::Connect object:
 
 ```my $vim = vEasy::Connect->new("myvcenter.demo.local", "root", "vmware");```
 
+#### vEasy Object Hierarchy
+
+![alt text](https://github.com/aaremiz/vEasy/blob/master/ObjectHierarchy.png "vEasy Object Hierarchy")
+
 #### Creating Entity Objects
 
 There are several ways how you can create vEasy entity objects. You can create the object by entity name, view or Managed Object Reference (see VMware vSphere SDK for Perl). 
