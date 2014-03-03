@@ -1,6 +1,8 @@
 ###Welcome to the vEasy Documentation Wiki!
 
  * [Quick Start Guide](QuickStartGuide)
+ * [README](../blob/master/README.md)
+ * [LICENSE](../blob/master/LICENSE)
 
 ####vEasy Automation Framework Reference
 
