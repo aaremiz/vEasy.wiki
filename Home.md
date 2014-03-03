@@ -1,6 +1,7 @@
 ###Welcome to the vEasy Documentation Wiki!
 
  * [Quick Start Guide](QuickStartGuide)
+ * [vEasy Examples](https://github.com/aaremiz/vEasy-Examples)
  * [README](../blob/master/README.md)
  * [LICENSE](../blob/master/LICENSE)
 
