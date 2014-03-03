@@ -22,6 +22,7 @@
 * [getDistributedVirtualSwitch()](#getdistributedvirtualswitch)
 * [getFolder()](#getfolder)
 * [getHostSystem()](#gethostsystem)
+* [getNetwork()](#getnetwork)
 * [getResourcePool()](#getresourcepool)
 * [getStoragePod()](#getstoragepod)
 * [getVirtualApp()](#getvirtualapp)
@@ -364,6 +365,26 @@ Returns reference to [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/v
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | Success: vEasy object. |  |
+| int | Failure: returns 0. | 0 |
+
+_________________________
+
+###getNetwork()
+
+Returns reference to [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEasy::Network) object.
+
+######Paremeters
+
+| Type | Description | Mandatory |
+| :--- | :--- | :--- |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
+
+######Return Values
+
+| Type | Description | Value |
+| :--- | :--- | :--- |
+| [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEasy::Network) | Success: vEasy object. |  |
 | int | Failure: returns 0. | 0 |
 
 _________________________
