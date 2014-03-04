@@ -11,8 +11,8 @@
  * [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect)
  * [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter)
  * [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore)
- * [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup)
- * [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch)
+ * [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup) INCOMPLETE
+ * [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) INCOMPLETE
  * [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
  * [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault)
  * [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder)
@@ -21,7 +21,7 @@
  * [vEasy::Object](https://github.com/aaremiz/vEasy/wiki/vEasy::Object)
  * [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool)
  * [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch)
- * [vEasy::StoragePod](https://github.com/aaremiz/vEasy/wiki/vEasy::StoragePod)
+ * [vEasy::StoragePod](https://github.com/aaremiz/vEasy/wiki/vEasy::StoragePod) INCOMPLETE
  * [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task)
- * [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp)
+ * [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) INCOMPLETE
  * [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)
