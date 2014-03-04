@@ -52,6 +52,31 @@ my $vm = $vim->getVirtualMachine($vm_moref);
 ```
 Check the vEasy::Connect documentation how to create objects for other entity types.
 
+#### Tasks
+
+Several functions of vEasy objects return vEasy::Task object. It  represents an operation performed by vCenter  Server or ESXi host. A task is used to monitor potentially long running operations. When a vEasy::Task is returned by a function the task may still be running. So in some cases it important to check whether the task is completed. vEasy::Task comes with several handy functions to check this. 
+
+* Waits task to complete (execution of the script will stop until the task is completed)
+  ```
+  $task->waitToComplete(<timeout in seconds>);
+  ```
+
+* Waits task to complete and checks if the outcome was successfull
+  ```
+  if( $task->completedOk() )
+  {
+	print "Success";
+  }
+  ```
+
+* Waits task to complete and checks if the outcome was failure
+  ```
+  if( $task->completedFailed() )
+  {
+        print "Failure";
+  }
+  ```
+
 ####Fault Handling
 
 VMware vSphere API errors are handled by throwing execeptions. vEasy automatically catches the execptions and they can be accesses with fault handling functions defined in vEasy::Connect and vEasy::Entity.
