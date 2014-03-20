@@ -28,7 +28,7 @@ Representation of a single VMware vSphere Datastore Cluster.
 * [enableIoLoadBalancing()](#enableioloadbalancing)
 * [disableIoLoadBalancing()](#disableioloadbalancing)
 * [setStorageDrsAutomationLevelToAutomated()](#setstoragedrsautomationleveltoautomated)
-* [setVirtualMachineMigrationModeToManual()](#setvirtualmachinemigrationmodetomanual)
+* [setStorageDrsAutomationLevelToManual()](#setstoragedrsautomationleveltomanual)
 * [keepVirtualMachineDisksOnSameDatastore()](#keepvirtualmachinedisksonsamedatastore)
 * [dontKeepVirtualMachinesDisksOnSameDatastore()](#dontkeepvirtualmachinesdisksonsamedatastore)
 * [setLoadBalanceInterval()](#setloadbalanceinterval)
@@ -402,7 +402,7 @@ Sets Storage DRS level to automated.
 
 _________________________
 
-###setVirtualMachineMigrationModeToManual()
+###setStorageDrsAutomationLevelToManual()
 
 Sets Storage DRS level to manual.
 
