@@ -548,7 +548,7 @@ Changes datastore cluster's I/O load imbalance threshold which tells that Storag
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
-| int | Milliseconds, 1-100 ms | Yes |
+| int | Value between 1-25, 1 = agressive, 25 = conservative | Yes |
 
 ######Return Values
 
