@@ -36,6 +36,7 @@
 * [shutdown()](#shutdown)
 * [standby()](#standby)
 * [createVirtualMachine()](#createvirtualmachine)
+* [createVirtualApp()](#createvirtualapp)
 * [rescanStorageDevices()](#rescanstoragedevices)
 * [rescanVmfsDatastores()](#rescanvmfsdatastores)
 * [createVmfsDatastore()](#createvmfsdatastore)
@@ -553,13 +554,33 @@ Creates a new virtual machine to the root resource pool of the host.
 | ref | Reference to the [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) to make the function call. | Yes |
 | string | Name of the new VM | Yes |
 | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) object | Yes |
-| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Yes |
+| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder). Not mandatory if connected directly to a hostsystem. | No |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | 1 | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) |
+| int | Failure | 0 |
+
+_________________________
+
+###createVirtualApp()
+
+Creates a new VirtualApp under the root resource pool.
+
+######Paremeters
+
+| Type | Description | Mandatory |
+| :--- | :--- | :--- |
+| string | Name of the new virtual app | Yes |
+| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Folder where the virtual app should be placed. Not mandatory if connected directly to a hostsystem. | No |
+
+######Return Values
+
+| Type | Description | Value |
+| :--- | :--- | :--- |
+| [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | ref |
 | int | Failure | 0 |
 
 _________________________

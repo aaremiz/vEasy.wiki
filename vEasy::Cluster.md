@@ -45,6 +45,7 @@ Representation of a single VMware vSphere Cluster.
 * [addHost()](#addhost)
 * [createChildResourcePool()](#createchildresourcepool)
 * [createVirtualMachine()](#createvirtualmachine)
+* [createVirtualApp()](#createvirtualapp)
 * [rescanStorageDevices()](#rescanstoragedevices)
 * [rescanVmfsDatastores()](#rescanvmfsdatastores)
 
@@ -626,7 +627,7 @@ _________________________
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | self->configure($config_spec) |
+| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
 |  |  | 0 |
 
 _________________________
@@ -716,7 +717,7 @@ _________________________
 
 ###createVirtualMachine()
 
-Create a new VirtualMachine under root ResourcePool.
+Creates a new VirtualMachine under the root resource pool.
 
 ######Paremeters
 
@@ -732,6 +733,26 @@ Create a new VirtualMachine under root ResourcePool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) | Success: [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object. | ref |
+| int | Failure | 0 |
+
+_________________________
+
+###createVirtualApp()
+
+Creates a new VirtualApp under the root resource pool.
+
+######Paremeters
+
+| Type | Description | Mandatory |
+| :--- | :--- | :--- |
+| string | Name of the new virtual app | Yes |
+| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Folder where the virtual app should be placed. | Yes |
+
+######Return Values
+
+| Type | Description | Value |
+| :--- | :--- | :--- |
+| [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | ref |
 | int | Failure | 0 |
 
 _________________________

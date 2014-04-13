@@ -6,9 +6,6 @@ Representation of a single VMware vSphere ResourcePool.
 
 * [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
 
-######Extended by:
-
-* [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp)
 
 #####Functions
 
@@ -33,6 +30,7 @@ Representation of a single VMware vSphere ResourcePool.
 * [checkIfChildResourcePoolExists()](#checkifchildresourcepoolexists)
 * [createChildResourcePool()](#createchildresourcepool)
 * [createVirtualMachine()](#createvirtualmachine)
+* [createVirtualApp()](#createvirtualapp)
 * [moveEntityToResourcePool()](#moveentitytoresourcepool)
 * [configure()](#configure)
 * [setMemoryLimit()](#setmemorylimit)
@@ -450,6 +448,26 @@ Creates a new virtual machine in to the resource pool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object | ref |
+| int | Failure | 0 |
+
+_________________________
+
+###createVirtualApp()
+
+Creates a new VirtualApp under the resource pool.
+
+######Paremeters
+
+| Type | Description | Mandatory |
+| :--- | :--- | :--- |
+| string | Name of the new virtual app | Yes |
+| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Folder where the virtual app should be placed. | Yes |
+
+######Return Values
+
+| Type | Description | Value |
+| :--- | :--- | :--- |
+| [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | ref |
 | int | Failure | 0 |
 
 _________________________
