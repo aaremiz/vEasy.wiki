@@ -23,5 +23,5 @@
  * [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool)
  * [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch)
  * [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task)
- * [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) INCOMPLETE
+ * [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp)
  * [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine)
