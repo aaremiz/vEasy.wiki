@@ -13,7 +13,7 @@
  * [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore)
  * [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster)
  * [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup) INCOMPLETE
- * [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) INCOMPLETE
+ * [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch)
  * [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
  * [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault)
  * [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder)
