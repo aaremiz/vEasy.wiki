@@ -67,7 +67,7 @@ Constructor for [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy:
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | Successfully created object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -193,13 +193,13 @@ Returns the cluster of the host.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) object | ref |
-| int | FAILURE | 0 |
+| boolean | Failure | false |
 
 _________________________
 
 ###getBootTime()
 
-
+Returns the date/time when the host last booted up.
 
 ######Paremeters
 
@@ -211,8 +211,8 @@ _________________________
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | self->getView()->runtime->bootTime |
-|  |  | 0 |
+| date | Boot date |  |
+| boolean | Failure | false |
 
 _________________________
 
@@ -286,7 +286,7 @@ Returns the host's uptime in seconds.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Seconds |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -305,7 +305,7 @@ Returns the host memory amount in Megabytes.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Megabytes |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -324,7 +324,7 @@ Returns memory usage of the host in Megabytes.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Megabytes |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -343,13 +343,13 @@ Returns CPU capacity of the host in Megahertz.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Megahertz |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
 ###getCpuUsageMhz()
 
-
+Returns the hosts CPU usage in Megahertz
 
 ######Paremeters
 
@@ -361,8 +361,8 @@ _________________________
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | self->getView()->summary->quickStats->overallCpuUsage |
-|  |  | 0 |
+| int | Megahertz |  |
+| boolean | Failure | false |
 
 _________________________
 
@@ -402,7 +402,7 @@ Sets host in maintenance mode
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -422,7 +422,7 @@ Exits the host from maintenance mode.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -441,7 +441,7 @@ Disconnects host from vCenter and stops sending heartbeats.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -460,7 +460,7 @@ Reconnects host to vCenter Server and updates agents required by vCenter Server.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -479,7 +479,7 @@ Reconfigures the host for High Availability.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -499,7 +499,7 @@ Reboots the host.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -519,7 +519,7 @@ Shuts down the host.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -539,7 +539,7 @@ Puts the host in standby mode.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -561,7 +561,7 @@ Creates a new virtual machine to the root resource pool of the host.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | 1 | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -581,7 +581,7 @@ Creates a new VirtualApp under the root resource pool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -600,7 +600,7 @@ Runs rescan on the host for new storage devices.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -619,7 +619,7 @@ Runs rescan on the host for new VMFS Datastores.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -640,7 +640,7 @@ Creates new VMFS datastore to a storage device.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -663,13 +663,13 @@ Adds new NFS datastore to the host.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
 ###getDnsServers()
 
-
+Returns the DNS servers used by the host.
 
 ######Paremeters
 
@@ -681,8 +681,8 @@ _________________________
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | self->netMgr()->getDnsServers() |
-| int | Failure | 0 |
+| string[] | Array of DNS servers |  |
+| boolean | Failure | false |
 
 _________________________
 
@@ -701,7 +701,7 @@ Returns the DNS nameservers used by the host.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | string[] | Array reference |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -720,7 +720,7 @@ Returns the domain name of the host.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | string | Domain name |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -739,7 +739,7 @@ Returns the default gateway of the host.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | string | DGW |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -759,7 +759,7 @@ Returns a [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/v
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) | [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -780,7 +780,7 @@ Creates a new standard virtual switch to the host.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) | [vEasy::StandardVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::StandardVirtualSwitch) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 

@@ -168,64 +168,62 @@ _________________________
 
 ###findView()
 
-
+Function used mostly internally to get a client side object from entity.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
-| type |  | No |
-| filter |  | No |
-| properties |  | No |
+| string | Type of the entity | Yes |
+| hash ref | Hash of filter properties | Yes |
+| hash ref | Hash of property values | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | self->{vim}->find_entity_view(view_type => $type, filter => $filter, properties => $properties) |
-|  |  | self->{vim}->find_entity_view(view_type => $type, filter => $filter) |
+| View | Entity view | ref |
 
 _________________________
 
 ###findViews()
 
-
+Function used mostly internally to get multiple client side objects from entities.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
-| type |  | No |
-| filter |  | No |
-| properties |  | No |
+| string | Type of the entity | Yes |
+| hash ref | Hash of filter properties | Yes |
+| hash ref | Hash of property values | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | self->{vim}->find_entity_views(view_type => $type, filter => $filter, properties => $properties) |
-|  |  | self->{vim}->find_entity_views(view_type => $type, filter => $filter) |
+| View | Entity view | ref |
 
 _________________________
 
 ###getViewFromMoRef()
 
-
+Function used mostly internally to get a client side object frin server side object.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
-| ref |  | No |
+| ref | API object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | self->{vim}->get_view(mo_ref => $ref) |
+| View | Entity view | ref |
 
 _________________________
 

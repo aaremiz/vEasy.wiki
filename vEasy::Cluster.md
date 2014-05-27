@@ -68,7 +68,7 @@ Constructor for [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cl
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) | Success: Returns [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -391,9 +391,9 @@ Checks if High Availability is enabled in the cluster.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | HA enabled | 1 |
-| int | HA disabled | 0 |
-| int | Info not available | 0 |
+| boolean | HA enabled | true |
+| boolean | HA disabled | false |
+| boolean | Info not available | false |
 
 _________________________
 
@@ -411,9 +411,9 @@ Checks if Dynamic Resource Scheduler is enabled in the cluster.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | DRS enabled | 1 |
-| int | DRS disabled | 0 |
-| int | Info not available | 0 |
+| boolean | DRS enabled | true |
+| boolean | DRS disabled | false |
+| boolean | Info not available | false |
 
 _________________________
 
@@ -426,15 +426,14 @@ _________________________
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
-| spec |  | No |
+| ClusterConfigSpecEx | API Object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | 0 |
-|  |  | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task)->new($self, $task) |
-|  |  | 0 |
+| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| boolean | Failure | false |
 
 _________________________
 
@@ -453,7 +452,7 @@ Enable Dynamic Resource Scheduler
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -472,7 +471,7 @@ Disable Dynamic Resource Scheduler
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -492,26 +491,27 @@ Set level how aggressively VMs are migrated. 1 = Aggressive, 5 = Conservative
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
 ###setDrsMode()
 
-
+Function used mostly internally.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
-| mode |  | No |
+| string | DRS Mode | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | self->configure($config_spec) |
+| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
+| boolean | Failure | false |
 
 _________________________
 
@@ -530,7 +530,7 @@ Set DRS to fully automated mode.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -549,7 +549,7 @@ Set DRS to partially automated mode.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -568,7 +568,7 @@ Set DRS to manual mode
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -589,7 +589,7 @@ Enable High Availability.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -608,27 +608,27 @@ Disable High Availability.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
 ###setAdmissionControlFailOverHost()
 
-
+Adds host as a High availability failover host. VMs are not run in the host in normal state.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) to make the function call. | Yes |
-| host |  | No |
+| [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-|  |  | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -648,7 +648,7 @@ Set the level how many host failures the cluster should tolerate.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -669,7 +669,7 @@ Set CPU and Memory percentages how much of clusters resources should be reserved
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -691,7 +691,7 @@ Add HostSystem to cluster. Requires that openssl is installed in the system.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -711,7 +711,7 @@ Creates a new child resourcepool to the cluster.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) | Success: [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -733,7 +733,7 @@ Creates a new VirtualMachine under the root resource pool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) | Success: [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -753,7 +753,7 @@ Creates a new VirtualApp under the root resource pool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -771,7 +771,7 @@ Rescan the Cluster's hosts for new storage devices.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int |  | 1 |
+| boolean |  | true |
 
 _________________________
 
@@ -789,7 +789,7 @@ Rescan the Cluster's hosts for new VMFS Datastores.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int |  | 1 |
+| boolean |  | true |
 
 _________________________
 

@@ -47,7 +47,7 @@ Constructor for [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) | Successfully created object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -160,7 +160,7 @@ _________________________
 
 ###getAllocatedCapacity()
 
-
+Returns the total amount of capacity allocated for VMs (non-thin provisioned maximum).
 
 ######Paremeters
 
@@ -215,7 +215,7 @@ _________________________
 
 ###getVmfsUuid()
 
-
+Returns the UUID of the VMFS datastore.
 
 ######Paremeters
 
@@ -227,8 +227,8 @@ _________________________
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| string |  |  |
-| int |  | 0 |
+| string | UUID |  |
+| boolean | Failure | false |
 
 _________________________
 
@@ -247,7 +247,7 @@ Returns the names of the extents used in the datastore.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | string | Extent name. i.e. naa.1234abcdef |  |
-| int |  | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -322,8 +322,8 @@ Refreshes all information related to the datastore.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -341,8 +341,8 @@ Removes datastore. Use with caution.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -360,8 +360,8 @@ Expands the datastore if the underlying extent has been extended.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 

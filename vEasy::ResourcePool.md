@@ -70,7 +70,7 @@ Constructor for [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEas
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEasy::Network) | Successfully created object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -106,7 +106,7 @@ Returns the memory limit of the resourcepool in Megabytes (-1 if there is no lim
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Megabytes |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -125,7 +125,7 @@ Returns the memory reservation of the resourcepool in Megabytes.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Megabytes |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -144,7 +144,7 @@ Returns the memory shares value of the resource pool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Shares value |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -163,7 +163,7 @@ Returns the memory shares level of the resource pool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | string | Shares level | custom/high/low/normal |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -218,7 +218,7 @@ Returns the CPU limit of the resource pool in Megahertz (-1 if there is no limit
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Megahertz |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -237,7 +237,7 @@ Returns the CPU reservation of the resource pool in Megahertz.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Megahertz |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -256,7 +256,7 @@ Returns the CPU shares value of the resource pool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Shares value |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -275,7 +275,7 @@ Returns the CPU shares level of the resource pool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | string | Shares level | custom/high/low/normal |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -330,7 +330,7 @@ Returns the total allocated memory amout of all VMs in the resource pool
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | int | Megabytes |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -386,7 +386,7 @@ Returns the cluster or host that owns this resource pool.
 | :--- | :--- | :--- |
 | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) object | ref |
 | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) | [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/vEasy::HostSystem) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -448,7 +448,7 @@ Creates a new virtual machine in to the resource pool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -468,7 +468,7 @@ Creates a new VirtualApp under the resource pool.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) | Success: [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -487,8 +487,8 @@ Moves entity into the resourcepool
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -507,8 +507,8 @@ Function used internally. Reconfigures the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -527,8 +527,8 @@ Sets memory limit value to the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -547,28 +547,28 @@ Sets memory reservation value to the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
 ###setExpandableMemoryReservation()
 
-
+Function used mostly internally.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki/vEasy::ResourcePool) to make the function call. | Yes |
-| enabled |  | No |
+| boolean | Boolean value | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
 |  |  | self->configure($resource_spec) |
-|  |  | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -586,8 +586,8 @@ Enables extendable memory reservation in the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -605,8 +605,8 @@ Disables extendable memory reservation in the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -626,8 +626,8 @@ Sets memory shares to the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -645,8 +645,8 @@ Removes memory limit from the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -664,8 +664,8 @@ Removes memory reservation from the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -684,8 +684,8 @@ Sets CPU limit to the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -704,8 +704,8 @@ Sets CPU reservation to the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -725,7 +725,7 @@ _________________________
 | Type | Description | Value |
 | :--- | :--- | :--- |
 |  |  | self->configure($resource_spec) |
-|  |  | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -743,8 +743,8 @@ Enables extendable CPU reservation in the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -762,8 +762,8 @@ Disables extendable CPU reservation in the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -783,8 +783,8 @@ Sets CPU shares to the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -802,8 +802,8 @@ Removes CPU limit from the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 
@@ -821,8 +821,8 @@ Removes CPU reservation from the resource pool.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-| int | Success | 1 |
-| int | Failure | 0 |
+| boolean | Success | true |
+| boolean | Failure | false |
 
 _________________________
 

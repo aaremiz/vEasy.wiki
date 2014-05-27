@@ -41,7 +41,7 @@ Constructor for [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy:
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) | Successfully created object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -77,7 +77,7 @@ Returns Datacenters root folder in Hosts and Clusters view.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Success: vEasy object. |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -96,7 +96,7 @@ Returns Datacenters root folder in Virtual Machines and Templates view.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Success: vEasy object. |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -115,7 +115,7 @@ Returns Datacenters root folder in Datastores and Datastore Clusters view.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Success: vEasy object. |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -134,28 +134,28 @@ Returns Datacenters root folder in Networks view.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Success: vEasy object. |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
 ###createChildFolder()
 
-
+Function used mostly internally.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
-| folder |  | No |
-| name |  | No |
+| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) object | Yes |
+| string | Name of the folder | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | child |
-|  |  | 0 |
+| [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Success: vEasy object. |  |
+| boolean | Failure | false |
 
 _________________________
 
@@ -175,7 +175,7 @@ Creates a child folder under Virtual Machines and Templates view.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Success: vEasy object. |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -195,7 +195,7 @@ Creates a child folder under Hosts and Clusters view.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Success: vEasy object. |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -215,7 +215,7 @@ Creates a child folder under Datastores and Datastore Clusters view.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Success: vEasy object. |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -235,7 +235,7 @@ Creates a child folder under Networks view.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Success: vEasy object. |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -255,7 +255,7 @@ Creates a new Cluster to the Datacenter.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) | Success: vEasy object. |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 

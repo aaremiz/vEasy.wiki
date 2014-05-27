@@ -868,7 +868,7 @@ _________________________
 
 ###addSasScsiController()
 
-
+Adds a virtual LSI Logic SAS SCSI controller to the virtual machine.
 
 ######Paremeters
 
@@ -888,7 +888,7 @@ _________________________
 
 ###addLsiLogicScsiController()
 
-Adds a virtual LSI Logic SAS SCSI controller to the virtual machine.
+Adds a virtual LSI Logic Paraller SCSI controller to the virtual machine.
 
 ######Paremeters
 

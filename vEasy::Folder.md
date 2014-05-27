@@ -6,9 +6,6 @@ Representation of a single VMware vSphere Folder.
 
 * [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
 
-######Extended by:
-
-* [vEasy::StoragePod](https://github.com/aaremiz/vEasy/wiki/vEasy::StoragePod)
 
 #####Functions
 
@@ -47,7 +44,7 @@ Constructor for [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Fol
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | Successfully created object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -163,7 +160,7 @@ Creates a new virtual machine into this folder.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) | [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) object |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -183,7 +180,7 @@ Creates a new datacenter into this folder.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) | [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) object |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -203,7 +200,7 @@ Creates a new sub folder into this folder.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) | [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) object |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -223,7 +220,7 @@ Creates a new cluster into this folder.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) | [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEasy::Cluster) object |  |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -245,45 +242,45 @@ Adds new hostsystem into this folder.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 
 ###createDatastoreCluster()
 
-
+Creates a new datastore cluster into the folder.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the function call. | Yes |
-| name |  | No |
+| string | Name | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | 0 |
+| boolean | Failure | false |
 
 _________________________
 
 ###createDistributedVirtualSwitch()
 
-
+Creates a new DistributedVirtualSwitch into the folder.
 
 ######Paremeters
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the function call. | Yes |
-| name |  | No |
+| string | Name | Yes |
 
 ######Return Values
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | 0 |
+| boolean | Failure | false |
 
 _________________________
 
@@ -303,7 +300,7 @@ Moves entity into this folder.
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | Success: [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object. | ref |
-| int | Failure | 0 |
+| boolean | Failure | false |
 
 _________________________
 

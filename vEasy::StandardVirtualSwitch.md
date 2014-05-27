@@ -1,4 +1,4 @@
-
+Representation of a single VMware vSphere HostSystem's StandardVirtualSwitch.
 
 #####Inheritance
 
