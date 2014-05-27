@@ -6,6 +6,9 @@ Representation of a single VMware vSphere ResourcePool.
 
 * [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
 
+######Extended by:
+
+* [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualApp)
 
 #####Functions
 

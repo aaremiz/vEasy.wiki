@@ -6,6 +6,9 @@ Representation of a single VMware vSphere Folder.
 
 * [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity)
 
+######Extended by:
+
+* [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster)
 
 #####Functions
 
