@@ -65,7 +65,7 @@ Destructor for [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Con
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 
 ######Return Values
 
@@ -82,7 +82,7 @@ Returns view to a vSphere API service content object. Mostly used internally.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 
 ######Return Values
 
@@ -100,7 +100,7 @@ Returns vSphere SDK for Perl connection object.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 
 ######Return Values
 
@@ -118,7 +118,7 @@ Check if target system is a vcenter or a host
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 
 ######Return Values
 
@@ -137,7 +137,7 @@ Check if target system is a HostSystem
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 
 ######Return Values
 
@@ -156,7 +156,7 @@ Get the root object of the inventory.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 
 ######Return Values
 
@@ -235,7 +235,7 @@ Returns reference to [vEasy::Cluster](https://github.com/aaremiz/vEasy/wiki/vEas
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -255,7 +255,7 @@ Returns reference to [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/v
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -275,7 +275,7 @@ Returns reference to [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vE
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -295,7 +295,7 @@ Returns reference to [vEasy::DistributedVirtualPortgroup](https://github.com/aar
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -315,7 +315,7 @@ Returns reference to [vEasy::DistributedVirtualSwitch](https://github.com/aaremi
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -335,7 +335,7 @@ Returns reference to [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -355,7 +355,7 @@ Returns reference to [vEasy::HostSystem](https://github.com/aaremiz/vEasy/wiki/v
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -375,7 +375,7 @@ Returns reference to [vEasy::Network](https://github.com/aaremiz/vEasy/wiki/vEas
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -395,7 +395,7 @@ Returns reference to [vEasy::ResourcePool](https://github.com/aaremiz/vEasy/wiki
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -415,7 +415,7 @@ Returns reference to [vEasy::StoragePod](https://github.com/aaremiz/vEasy/wiki/v
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -435,7 +435,7 @@ Returns reference to [vEasy::VirtualApp](https://github.com/aaremiz/vEasy/wiki/v
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -455,7 +455,7 @@ Returns reference to [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wi
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string/ref | ManagedObjectReference or view to a ClusterComputeResource or name of the Entity. | Yes |
 
 ######Return Values
@@ -475,7 +475,7 @@ Returns an array reference that contains all [vEasy::Fault](https://github.com/a
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 
 ######Return Values
 
@@ -493,7 +493,7 @@ Returns latest [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 
 ######Return Values
 
@@ -512,7 +512,7 @@ Returns the message string of latest [vEasy::Fault](https://github.com/aaremiz/v
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 
 ######Return Values
 
@@ -531,7 +531,7 @@ Adds new [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to t
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) | Add new fault to this entity | Yes |
 
 ######Return Values
@@ -551,7 +551,7 @@ Adds new custom [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Faul
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connect) to make the function call. | Yes |
 | string | Fault message | Yes |
 
 ######Return Values

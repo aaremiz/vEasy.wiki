@@ -40,7 +40,7 @@ Destructor for [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to make the function call. | Yes |
 
 ######Return Values
 
@@ -57,7 +57,7 @@ Returns the fault message.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to make the function call. | Yes |
 
 ######Return Values
 
@@ -75,7 +75,7 @@ Returns the type of the fault.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to make the function call. | Yes |
 
 ######Return Values
 

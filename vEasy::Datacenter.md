@@ -53,7 +53,7 @@ Destructor for [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
 
 ######Return Values
 
@@ -70,7 +70,7 @@ Returns Datacenters root folder in Hosts and Clusters view.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
 
 ######Return Values
 
@@ -89,7 +89,7 @@ Returns Datacenters root folder in Virtual Machines and Templates view.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
 
 ######Return Values
 
@@ -108,7 +108,7 @@ Returns Datacenters root folder in Datastores and Datastore Clusters view.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
 
 ######Return Values
 
@@ -127,7 +127,7 @@ Returns Datacenters root folder in Networks view.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
 
 ######Return Values
 
@@ -167,7 +167,7 @@ Creates a child folder under Virtual Machines and Templates view.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
 | name | Name of the new folder | Yes |
 
 ######Return Values
@@ -187,7 +187,7 @@ Creates a child folder under Hosts and Clusters view.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
 | name | Name of the new folder | Yes |
 
 ######Return Values
@@ -207,7 +207,7 @@ Creates a child folder under Datastores and Datastore Clusters view.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
 | name | Name of the new folder | Yes |
 
 ######Return Values
@@ -227,7 +227,7 @@ Creates a child folder under Networks view.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
 | name | Name of the new folder | Yes |
 
 ######Return Values
@@ -247,7 +247,7 @@ Creates a new Cluster to the Datacenter.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datacenter](https://github.com/aaremiz/vEasy/wiki/vEasy::Datacenter) to make the function call. | Yes |
 | string | Name of the cluster | Yes |
 
 ######Return Values

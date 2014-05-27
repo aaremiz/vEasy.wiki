@@ -45,7 +45,7 @@ Destructor for [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/v
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup) to make the fuction call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup) to make the function call. | Yes |
 
 ######Return Values
 
@@ -62,7 +62,7 @@ Returns reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aa
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup) to make the fuction call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup) to make the function call. | Yes |
 
 ######Return Values
 
@@ -80,7 +80,7 @@ Returns the UUID that identifies this DistributedVirtualPortgroup.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| ref | Reference to the [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup) to make the fuction call. | Yes |
+| ref | Reference to the [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup) to make the function call. | Yes |
 
 ######Return Values
 

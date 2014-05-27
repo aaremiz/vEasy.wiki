@@ -71,7 +71,7 @@ Destructor for [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Enti
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -88,7 +88,7 @@ Returns  the name of the entity
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -106,7 +106,7 @@ Returns the [vEasy::Connect](https://github.com/aaremiz/vEasy/wiki/vEasy::Connec
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -124,7 +124,7 @@ Returns the Type of the entity.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -142,7 +142,7 @@ Returns the vSphere API client side object of this entity. Used internally and c
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -160,7 +160,7 @@ Returns the full inventory path of the object in vSphere infrastructure.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -178,7 +178,7 @@ Returns the vSphere API server side object of this entity. Used internally and c
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -196,7 +196,7 @@ Returns the unique identifier of the entity.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -214,7 +214,7 @@ Returns the parent object of this entity.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -236,7 +236,7 @@ Returns the overall status of the entity.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -254,7 +254,7 @@ Refreshes this object info from the target server.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -272,7 +272,7 @@ Removes/deletes the entity.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -291,7 +291,7 @@ Renames the entity.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 | string | New name | Yes |
 
 ######Return Values
@@ -311,7 +311,7 @@ Reloads the entity info, i.e. manually edited VM config file changes.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -330,7 +330,7 @@ Set vCenter custom value to the entity.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 | string | Name of custom value field | Yes |
 | string | Value for the custom field | Yes |
 | global | Global custom fields can be assigned to all entity types, default is not global | No |
@@ -352,7 +352,7 @@ Returns the value in vCenter custom field.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 | name |  | No |
 
 ######Return Values
@@ -372,7 +372,7 @@ Returns an array reference that contains all [vEasy::Fault](https://github.com/a
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -390,7 +390,7 @@ Returns latest [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -409,7 +409,7 @@ Returns the message string of latest [vEasy::Fault](https://github.com/aaremiz/v
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 
 ######Return Values
 
@@ -428,7 +428,7 @@ Adds new [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) to t
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 | [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Fault) | Add new fault to this entity | Yes |
 
 ######Return Values
@@ -448,7 +448,7 @@ Adds new custom [vEasy::Fault](https://github.com/aaremiz/vEasy/wiki/vEasy::Faul
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Entity](https://github.com/aaremiz/vEasy/wiki/vEasy::Entity) to make the function call. | Yes |
 | string | Fault message | Yes |
 
 ######Return Values

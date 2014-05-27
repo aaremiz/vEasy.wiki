@@ -59,7 +59,7 @@ Destructor for [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::D
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -112,7 +112,7 @@ Returns datastore's total capacity in Megabytes.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -130,7 +130,7 @@ Returns datastore's free capacity in Megabytes.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -148,7 +148,7 @@ Returns datastore's used capacity in Megabytes.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -166,7 +166,7 @@ Returns the total amount of capacity allocated for VMs (non-thin provisioned max
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -184,7 +184,7 @@ Returns datastores filesystem type, i.e. VMFS/NFS
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -202,7 +202,7 @@ Returns the major version of VMFS filesystem
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -221,7 +221,7 @@ Returns the UUID of the VMFS datastore.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -240,7 +240,7 @@ Returns the names of the extents used in the datastore.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -259,7 +259,7 @@ Returns NFS datastore's IP/FQDN.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -278,7 +278,7 @@ Returns the used filesystem path in the NFS server.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -297,7 +297,7 @@ Returns the username used when connecting to the NFS datastore.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -316,7 +316,7 @@ Refreshes all information related to the datastore.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -335,7 +335,7 @@ Removes datastore. Use with caution.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 
@@ -354,7 +354,7 @@ Expands the datastore if the underlying extent has been extended.
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Datastore](https://github.com/aaremiz/vEasy/wiki/vEasy::Datastore) to make the function call. | Yes |
 
 ######Return Values
 

@@ -68,7 +68,7 @@ Destructor for [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/v
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) to make the function call. | Yes |
 
 ######Return Values
 

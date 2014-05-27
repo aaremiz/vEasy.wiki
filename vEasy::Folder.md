@@ -59,7 +59,7 @@ Destructor for [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Fold
 
 | Type | Description | Mandatory |
 | :--- | :--- | :--- |
-| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the fuction call. | Yes |
+| self | Reference to the [vEasy::Folder](https://github.com/aaremiz/vEasy/wiki/vEasy::Folder) to make the function call. | Yes |
 
 ######Return Values
 
