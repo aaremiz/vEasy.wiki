@@ -567,7 +567,7 @@ Function used mostly internally.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
-|  |  | self->configure($resource_spec) |
+| boolean | Success | true |
 | boolean | Failure | false |
 
 _________________________

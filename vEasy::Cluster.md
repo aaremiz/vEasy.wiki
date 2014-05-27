@@ -419,7 +419,7 @@ _________________________
 
 ###configure()
 
-
+Function used mostly internally.
 
 ######Paremeters
 
