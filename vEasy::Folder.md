@@ -264,6 +264,7 @@ Creates a new datastore cluster into the folder.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
+| [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) | [vEasy::DatastoreCluster](https://github.com/aaremiz/vEasy/wiki/vEasy::DatastoreCluster) object |  |
 | boolean | Failure | false |
 
 _________________________
@@ -283,6 +284,7 @@ Creates a new DistributedVirtualSwitch into the folder.
 
 | Type | Description | Value |
 | :--- | :--- | :--- |
+| [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) | [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) object |  |
 | boolean | Failure | false |
 
 _________________________
