@@ -14,6 +14,7 @@ Representation of a single VMware vSphere DistributedVirtualSwitch.
 * [getHosts()](#gethosts)
 * [getVirtualMachines()](#getvirtualmachines)
 * [getDistributedVirtualPortgroups()](#getdistributedvirtualportgroups)
+* [getNetworkResourcePoolKeyByName()](#getnetworkresourcepoolkeybyname)
 * [getContactPersonName()](#getcontactpersonname)
 * [getContactInformation()](#getcontactinformation)
 * [getNotes()](#getnotes)
@@ -36,6 +37,7 @@ Representation of a single VMware vSphere DistributedVirtualSwitch.
 * [setNotes()](#setnotes)
 * [setContactPersonName()](#setcontactpersonname)
 * [setContactInformation()](#setcontactinformation)
+* [setAmountOfUplinks()](#setamountofuplinks)
 * [addHostToDvs()](#addhosttodvs)
 * [removeHostFromDvs()](#removehostfromdvs)
 * [addHostPhysicalNicToDvs()](#addhostphysicalnictodvs)
@@ -132,6 +134,26 @@ Function that returns distributed virtual porthgroups related to the Distributed
 | Type | Description | Value |
 | :--- | :--- | :--- |
 | [vEasy::DistributedVirtualPortgroup](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualPortgroup)[] | Array reference to [vEasy::VirtualMachine](https://github.com/aaremiz/vEasy/wiki/vEasy::VirtualMachine) objects. | ref |
+
+_________________________
+
+###getNetworkResourcePoolKeyByName()
+
+
+
+######Paremeters
+
+| Type | Description | Mandatory |
+| :--- | :--- | :--- |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| name |  | No |
+
+######Return Values
+
+| Type | Description | Value |
+| :--- | :--- | :--- |
+|  |  | pool[0]->key |
+|  |  | 0 |
 
 _________________________
 
@@ -549,6 +571,27 @@ Sets administration contact information Other details value to the DistributedVi
 | :--- | :--- | :--- |
 | ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
 | string | Other details field | Yes |
+
+######Return Values
+
+| Type | Description | Value |
+| :--- | :--- | :--- |
+| [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) | [vEasy::Task](https://github.com/aaremiz/vEasy/wiki/vEasy::Task) object | ref |
+| boolean | Failure | false |
+
+_________________________
+
+###setAmountOfUplinks()
+
+Sets amount host proxy switch uplinks in the DistributedVirtualSwitch
+
+######Paremeters
+
+| Type | Description | Mandatory |
+| :--- | :--- | :--- |
+| ref | Reference to the [vEasy::DistributedVirtualSwitch](https://github.com/aaremiz/vEasy/wiki/vEasy::DistributedVirtualSwitch) to make the function call. | Yes |
+| int | Amount of uplinks per proxy switch | Yes |
+| string | Prefix for the uplink naming (default Uplink) | No |
 
 ######Return Values
 
